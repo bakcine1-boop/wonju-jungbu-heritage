@@ -138,7 +138,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .epi .d70 b{font-family:var(--serif);font-size:18px;font-weight:500}
 
 /* ---------- story (scenes) ---------- */
-.story-head{padding:clamp(88px,12vw,150px) 0 clamp(40px,6vw,70px)}
+.story-head{padding:clamp(88px,12vw,150px) var(--gut) clamp(40px,6vw,70px)}
 .story{background:var(--night);color:var(--on-night);padding:0}
 .scene{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;overflow:hidden;border-top:1px solid var(--line-n)}
 .scene .bg{position:absolute;inset:0}
